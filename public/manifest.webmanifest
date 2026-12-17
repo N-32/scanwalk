@@ -1,0 +1,19 @@
+{
+  "name": "ScanWalk — 3D Capture Navigator",
+  "short_name": "ScanWalk",
+  "description": "Browse, level, and navigate exports from 3D capture apps — Gaussian Splats, textured meshes, LiDAR point clouds, and ZIP bundles.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d11",
+  "theme_color": "#0b0d11",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

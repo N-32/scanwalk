@@ -1,0 +1,36 @@
+{
+  "name": "scanwalk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@loaders.gl/core": "^4.3.0",
+    "@loaders.gl/las": "^4.3.0",
+    "@sparkjsdev/spark": "^2.4.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.83.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "jsdom": "^26.0.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~5.8.3",
+    "vite": "^8.4.0",
+    "vitest": "^4.0.0"
+  }
+}
